@@ -2089,7 +2089,7 @@ web_app = Flask(__name__)
 
 @web_app.route('/')
 def home():
-    return "Bot is alive!"
+    return "OK", 200
 
 def run_web():
     port = int(os.environ.get("PORT", 10000))
